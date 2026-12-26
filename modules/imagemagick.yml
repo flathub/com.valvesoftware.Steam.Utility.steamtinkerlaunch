@@ -8,8 +8,8 @@ config-opts:
   - --without-heic
 sources:
   - type: archive
-    url: https://github.com/ImageMagick/ImageMagick/archive/7.1.2-37.tar.gz
-    sha256: 197726f9d5834a74efcf31846edcada92ff9a939045916c1a2b267d5830fadb0
+    url: https://github.com/ImageMagick/ImageMagick/archive/7.1.2-39.tar.gz
+    sha256: 963130f248a8282fc5caa3cb65b1dada8cd6092229b08976839a24c9ee5a5f74
     x-checker-data:
       type: anitya
       project-id: 1372
